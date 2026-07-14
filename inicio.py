@@ -12,3 +12,5 @@ while True:
           opcion = stock - opcion  
     except ValueError:
         print("error, ingrese numero entero")
+
+#alo soy yo el chupa
