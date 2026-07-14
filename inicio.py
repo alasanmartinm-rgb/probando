@@ -5,6 +5,7 @@ print("malva")
 
 
 stock= 100
+
 while True:
     try:
         opcion = int(input("ingrese cuantos malva"))
@@ -13,4 +14,4 @@ while True:
     except ValueError:
         print("error, ingrese numero entero")
 
-#alo soy yo el chupa
+#mensaje bueno
