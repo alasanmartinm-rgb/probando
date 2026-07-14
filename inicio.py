@@ -6,7 +6,7 @@ print("malva")
 
 
 while True:
-
-    opcion = int(input(ingrense cuantos malva))
-    if opcion > 0 and opcion < 5:
-        
+    try:
+        opcion = int(input(ingrense cuantos malva)):
+        if opcion > 0 and opcion < 5:
+            return True
