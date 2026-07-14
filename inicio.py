@@ -4,9 +4,11 @@ print ("funcional")
 print("malva")
 
 
-
+stock= 100
 while True:
     try:
-        opcion = int(input(ingrense cuantos malva)):
+        opcion = int(input("ingrese cuantos malva"))
         if opcion > 0 and opcion < 5:
-            return True
+          opcion = stock - opcion  
+    except ValueError:
+        print("error, ingrese numero entero")
